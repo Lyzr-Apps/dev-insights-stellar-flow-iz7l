@@ -1,0 +1,44 @@
+{
+  "agent_name": "Web Research Agent",
+  "agent_id": "699961bd730bbd74d53e8a1c",
+  "description": "Searches the web for the latest UI framework releases, tooling updates, changelog summaries, and community discussions related to user-specified topics",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "findings": [
+      {
+        "framework": "string",
+        "updates": [
+          {
+            "title": "string",
+            "type": "string",
+            "version": "string",
+            "date": "string",
+            "summary": "string",
+            "source_url": "string"
+          }
+        ]
+      }
+    ],
+    "search_date": "string"
+  },
+  "example_response": {
+    "findings": [
+      {
+        "framework": "sample string",
+        "updates": [
+          {
+            "title": "sample string",
+            "type": "sample string",
+            "version": "sample string",
+            "date": "sample string",
+            "summary": "sample string",
+            "source_url": "sample string"
+          }
+        ]
+      }
+    ],
+    "search_date": "sample string"
+  }
+}

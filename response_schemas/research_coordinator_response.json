@@ -1,0 +1,66 @@
+{
+  "agent_name": "Research Coordinator",
+  "agent_id": "699961d233bee1a8dbeac339",
+  "description": "Coordinates the research and synthesis workflow \u2014 routes user topics to the research agent, passes raw findings to the synthesis agent, and returns the final structured digest",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "digest_title": "string",
+    "key_takeaways": [
+      {
+        "takeaway": "string",
+        "priority": "string"
+      }
+    ],
+    "whats_new": [
+      {
+        "framework": "string",
+        "title": "string",
+        "version": "string",
+        "category": "string",
+        "date": "string",
+        "description": "string",
+        "breaking_changes": "boolean",
+        "source_url": "string"
+      }
+    ],
+    "trend_highlights": [
+      {
+        "trend_name": "string",
+        "direction": "string",
+        "analysis": "string"
+      }
+    ],
+    "generated_date": "string"
+  },
+  "example_response": {
+    "digest_title": "sample string",
+    "key_takeaways": [
+      {
+        "takeaway": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "whats_new": [
+      {
+        "framework": "sample string",
+        "title": "sample string",
+        "version": "sample string",
+        "category": "sample string",
+        "date": "sample string",
+        "description": "sample string",
+        "breaking_changes": false,
+        "source_url": "sample string"
+      }
+    ],
+    "trend_highlights": [
+      {
+        "trend_name": "sample string",
+        "direction": "sample string",
+        "analysis": "sample string"
+      }
+    ],
+    "generated_date": "sample string"
+  }
+}

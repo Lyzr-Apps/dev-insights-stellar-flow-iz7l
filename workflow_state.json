@@ -1,0 +1,57 @@
+{
+  "app_name": "UI Dev Research Assistant",
+  "agents": {
+    "web_research_agent": {
+      "agent_id": "699961bd730bbd74d53e8a1c",
+      "name": "Web Research Agent",
+      "type": "sub_agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "top_p": 1,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "response_schema_file": "response_schemas/web_research_agent_response.json"
+    },
+    "report_synthesis_agent": {
+      "agent_id": "699961bd0ab3a50ca24854b1",
+      "name": "Report Synthesis Agent",
+      "type": "sub_agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "response_schema_file": "response_schemas/report_synthesis_agent_response.json"
+    },
+    "research_coordinator": {
+      "agent_id": "699961d233bee1a8dbeac339",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false,
+      "has_tools": false,
+      "has_knowledge_base": false,
+      "managed_agents": [
+        "699961bd730bbd74d53e8a1c",
+        "699961bd0ab3a50ca24854b1"
+      ],
+      "response_schema_file": "response_schemas/research_coordinator_response.json"
+    }
+  },
+  "primary_agent_id": "699961d233bee1a8dbeac339",
+  "workflow_pattern": "manager_subagent",
+  "schedules": {}
+}
